@@ -1,0 +1,63 @@
+{
+  "loginData":{
+  "valid": [
+    {
+      "userName": "anishanair60",
+      "passWord": "testing"
+    }
+
+  ],
+  "valid1":[
+
+    {
+      "userName": "anishanair40",
+      "passWord": "testing"
+    }
+
+
+  ],
+
+  "valid2":[
+
+    {
+      "userName": "anishanair9090",
+      "passWord": "testing"
+    }
+
+  ],
+
+  "invalid1": [
+    {
+      "invaliduserName": "anishanair404",
+      "passWord": "testing"
+    
+    }
+  ],
+
+  "invalid2": [
+    {
+      "validusername1": "anishanair40",
+      "invalidpassword": "testing123"
+    }
+  ],
+
+  "invalid3": [
+    {
+      "invaliduserName": "anishanair404",
+      "invalidpassword": "testing123"
+    }
+  ]
+},
+
+"orderData":{
+      "Name": "Anisha",
+      "Country": "Canada",
+      "City" :"Calgary",
+      "CreditCard":"635745743858",
+      "Month" : "05",
+      "Year" :"2029"
+    }
+  }
+
+  
+
